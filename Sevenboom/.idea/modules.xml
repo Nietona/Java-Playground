@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../Palindrome Name Checker/Palindrome Name Checker.iml" filepath="$PROJECT_DIR$/../Palindrome Name Checker/Palindrome Name Checker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sevenboom.iml" filepath="$PROJECT_DIR$/Sevenboom.iml" />
+    </modules>
+  </component>
+</project>
